@@ -1,0 +1,98 @@
+{
+  "n_queries": 10,
+  "accuracy": 0.0,
+  "avg_token_f1": 0.09761904761904763,
+  "dont_know_rate": 0.1,
+  "per_query": [
+    {
+      "id": "diag-01",
+      "question": "What protocol does RFC 7252 define for constrained nodes and networks?",
+      "reference_answer": "The Constrained Application Protocol (CoAP).",
+      "prediction": "RFC 7252 defines the Constrained Resource Protocol (CRP) for constrained nodes and networks.",
+      "correct": false,
+      "token_f1": 0.33333333333333337,
+      "dont_know": false
+    },
+    {
+      "id": "diag-02",
+      "question": "According to RFC 7230, what application-level protocol is described for distributed hypertext systems?",
+      "reference_answer": "HTTP/1.1.",
+      "prediction": "I don't know",
+      "correct": false,
+      "token_f1": 0.0,
+      "dont_know": true
+    },
+    {
+      "id": "diag-03",
+      "question": "What conceptual database does RFC 7210 specify information for?",
+      "reference_answer": "A database of long-lived symmetric cryptographic keys.",
+      "prediction": "RFC 7210 specifies information for an XML Schema Definition (XSD) schema.",
+      "correct": false,
+      "token_f1": 0.0,
+      "dont_know": false
+    },
+    {
+      "id": "diag-04",
+      "question": "What mechanism does RFC 7219 specify for source address validation?",
+      "reference_answer": "SEND Source Address Validation Improvement (SAVI).",
+      "prediction": "RFC 7219 specifies that source addresses must be validated using DNSSEC (Domain Name System Security Extensions). This ensures that the IP address associated with a domain name is correctly resolved and verified by the DNS system.",
+      "correct": false,
+      "token_f1": 0.09523809523809525,
+      "dont_know": false
+    },
+    {
+      "id": "diag-05",
+      "question": "What architecture does RFC 7245 describe for media recording?",
+      "reference_answer": "An architecture for media recording using the Session Initiation Protocol (SIP).",
+      "prediction": "RFC 7245 describes an open standard for media recording that uses a combination of hardware and software technologies to capture, store, and manage audio and video data. The technology includes features such as real-time streaming, high-quality encoding, and support for various file formats. This standard aims to provide a flexible and scalable solution for recording and managing multimedia content across different devices and platforms.",
+      "correct": false,
+      "token_f1": 0.1333333333333333,
+      "dont_know": false
+    },
+    {
+      "id": "diag-06",
+      "question": "What security mechanism does RFC 7366 negotiate for TLS and DTLS?",
+      "reference_answer": "Encrypt-then-MAC in place of MAC-then-encrypt.",
+      "prediction": "RFC 7366 specifies that TLS (Transport Layer Security) and DTLS (Data Encryption for Transport Layer Security) use the following security mechanisms:\n\n- **TLS 1.2**: Uses AES-256-CBC with a key length of 256 bits.\n- **DTLS 1.2**: Uses AES-256-CBC with a key length of 256 bits.\n\nBoth protocols support additional features such as:\n\n- **",
+      "correct": false,
+      "token_f1": 0.03333333333333333,
+      "dont_know": false
+    },
+    {
+      "id": "diag-07",
+      "question": "What format and processing rules does RFC 7396 define?",
+      "reference_answer": "JSON Merge Patch.",
+      "prediction": "RFC 7396 defines the following format and processing rules:\n\n1. **Format**: The document uses a specific XML schema to define its structure.\n2. **Processing Rules**:\n   - **Document Structure**: The document follows a well-defined structure with elements like `xsi:schemaLocation`, `xsi:import`, and `xsi:noNamespaceSchemaLocation`.\n   - **Element Definitions**: Each element has a unique name and a corresponding namespace URI.\n   -",
+      "correct": false,
+      "token_f1": 0.0,
+      "dont_know": false
+    },
+    {
+      "id": "diag-08",
+      "question": "What framework does RFC 7336 present?",
+      "reference_answer": "A framework for Content Distribution Network Interconnection (CDNI).",
+      "prediction": "RFC 7336 presents the Internet Protocol (IP) version 4 (IPv4).",
+      "correct": false,
+      "token_f1": 0.0,
+      "dont_know": false
+    },
+    {
+      "id": "diag-09",
+      "question": "What HTTP authentication method does RFC 7486 describe?",
+      "reference_answer": "HTTP Origin-Bound Authentication (HOBA).",
+      "prediction": "RFC 7486 describes Basic Authentication as an HTTP authentication method.",
+      "correct": false,
+      "token_f1": 0.28571428571428575,
+      "dont_know": false
+    },
+    {
+      "id": "diag-10",
+      "question": "What topic does RFC 7320 discuss regarding URIs?",
+      "reference_answer": "URI design and ownership.",
+      "prediction": "RFC 7320 discusses the use of Uniform Resource Identifiers (URIs) in the context of web standards and protocols. It defines how to represent URLs as URI strings and provides guidelines for their usage across different applications and systems.",
+      "correct": false,
+      "token_f1": 0.09523809523809525,
+      "dont_know": false
+    }
+  ]
+}

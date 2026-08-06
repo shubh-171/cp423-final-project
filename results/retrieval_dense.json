@@ -1,0 +1,351 @@
+{
+  "method": "dense",
+  "n_queries": 12,
+  "summary": {
+    "recall@1": 0.041666666666666664,
+    "precision@1": 0.08333333333333333,
+    "mrr@1": 0.08333333333333333,
+    "hit@1": 0.08333333333333333,
+    "recall@3": 0.2916666666666667,
+    "precision@3": 0.16666666666666666,
+    "mrr@3": 0.2222222222222222,
+    "hit@3": 0.4166666666666667,
+    "recall@5": 0.3333333333333333,
+    "precision@5": 0.11666666666666668,
+    "mrr@5": 0.2222222222222222,
+    "hit@5": 0.4166666666666667
+  },
+  "per_query": [
+    {
+      "id": "q01",
+      "question": "What kind of policies can SIP entities distribute using the load-control event package in RFC 7200?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7200::chunk-0",
+        "rfc:7200::chunk-5"
+      ],
+      "retrieved_ids": [
+        "rfc:7200::chunk-7",
+        "rfc:7200::chunk-5",
+        "rfc:7200::chunk-11",
+        "rfc:7200::chunk-0",
+        "rfc:7200::chunk-8"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.5,
+      "precision@3": 0.3333333333333333,
+      "mrr@3": 0.5,
+      "hit@3": 1.0,
+      "recall@5": 1.0,
+      "precision@5": 0.4,
+      "mrr@5": 0.5,
+      "hit@5": 1.0
+    },
+    {
+      "id": "q02",
+      "question": "Who manages the URN namespace registered in RFC 7207 for Eurosystem messaging?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7207::chunk-0",
+        "rfc:7207::chunk-9"
+      ],
+      "retrieved_ids": [
+        "rfc:7207::chunk-8",
+        "rfc:7207::chunk-7",
+        "rfc:7207::chunk-0",
+        "rfc:7207::chunk-10",
+        "rfc:7207::chunk-11"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.5,
+      "precision@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "hit@3": 1.0,
+      "recall@5": 0.5,
+      "precision@5": 0.2,
+      "mrr@5": 0.3333333333333333,
+      "hit@5": 1.0
+    },
+    {
+      "id": "q03",
+      "question": "RFC 7204 outlines requirements for adding which security functionality to NFSv4.2?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7204::chunk-0"
+      ],
+      "retrieved_ids": [
+        "rfc:7204::chunk-6",
+        "rfc:7204::chunk-7",
+        "rfc:7204::chunk-0",
+        "rfc:7204::chunk-10",
+        "rfc:7204::chunk-9"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "hit@3": 1.0,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "mrr@5": 0.3333333333333333,
+      "hit@5": 1.0
+    },
+    {
+      "id": "q04",
+      "question": "Why does RFC 7225 define a PCP option for discovering NAT64 IPv6 prefixes?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7225::chunk-0",
+        "rfc:7225::chunk-5"
+      ],
+      "retrieved_ids": [
+        "rfc:7225::chunk-5",
+        "rfc:7225::chunk-10",
+        "rfc:7225::chunk-0",
+        "rfc:7225::chunk-6",
+        "rfc:7225::chunk-7"
+      ],
+      "recall@1": 0.5,
+      "precision@1": 1.0,
+      "mrr@1": 1.0,
+      "hit@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.6666666666666666,
+      "mrr@3": 1.0,
+      "hit@3": 1.0,
+      "recall@5": 1.0,
+      "precision@5": 0.4,
+      "mrr@5": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "id": "q05",
+      "question": "What earlier IODEF specification does RFC 7203 extend?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7203::chunk-0"
+      ],
+      "retrieved_ids": [
+        "rfc:7495::chunk-3",
+        "rfc:7495::chunk-1",
+        "rfc:7203::chunk-10",
+        "rfc:7371::chunk-0",
+        "rfc:7203::chunk-7"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.0,
+      "precision@3": 0.0,
+      "mrr@3": 0.0,
+      "hit@3": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "mrr@5": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "id": "q06",
+      "question": "What is RFC 7229 intended to provide for implementers?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7229::chunk-0",
+        "rfc:7229::chunk-5"
+      ],
+      "retrieved_ids": [
+        "rfc:7470::chunk-7",
+        "rfc:7414::chunk-5",
+        "rfc:7290::chunk-6",
+        "rfc:7322::chunk-0",
+        "rfc:7414::chunk-7"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.0,
+      "precision@3": 0.0,
+      "mrr@3": 0.0,
+      "hit@3": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "mrr@5": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "id": "q07",
+      "question": "What does RFC 7224 define as its main contribution?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7224::chunk-0"
+      ],
+      "retrieved_ids": [
+        "rfc:7297::chunk-5",
+        "rfc:7322::chunk-0",
+        "rfc:7290::chunk-6",
+        "rfc:7329::chunk-3",
+        "rfc:7470::chunk-7"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.0,
+      "precision@3": 0.0,
+      "mrr@3": 0.0,
+      "hit@3": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "mrr@5": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "id": "q08",
+      "question": "According to RFC 7228, what kind of networks does the terminology document focus on?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7228::chunk-0"
+      ],
+      "retrieved_ids": [
+        "rfc:7381::chunk-8",
+        "rfc:7305::chunk-6",
+        "rfc:7426::chunk-1",
+        "rfc:7276::chunk-10",
+        "rfc:7336::chunk-4"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.0,
+      "precision@3": 0.0,
+      "mrr@3": 0.0,
+      "hit@3": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "mrr@5": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "id": "q09",
+      "question": "What HTTP extension header field purpose is described in RFC 7239?",
+      "question_type": "factoid",
+      "gold_chunk_ids": [
+        "rfc:7239::chunk-0"
+      ],
+      "retrieved_ids": [
+        "rfc:7239::chunk-6",
+        "rfc:7239::chunk-8",
+        "rfc:7239::chunk-7",
+        "rfc:7480::chunk-6",
+        "rfc:7240::chunk-0"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.0,
+      "precision@3": 0.0,
+      "mrr@3": 0.0,
+      "hit@3": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "mrr@5": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "id": "q10",
+      "question": "RFC 7220 and RFC 7225 both extend PCP. What new option does each define?",
+      "question_type": "multi-hop",
+      "gold_chunk_ids": [
+        "rfc:7220::chunk-0",
+        "rfc:7225::chunk-0"
+      ],
+      "retrieved_ids": [
+        "rfc:7470::chunk-7",
+        "rfc:7334::chunk-5",
+        "rfc:7488::chunk-5",
+        "rfc:7220::chunk-10",
+        "rfc:7420::chunk-5"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.0,
+      "precision@3": 0.0,
+      "mrr@3": 0.0,
+      "hit@3": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "mrr@5": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "id": "q11",
+      "question": "Compare RFC 7200 and RFC 7206: what SIP/multimedia problem does each document address?",
+      "question_type": "multi-hop",
+      "gold_chunk_ids": [
+        "rfc:7200::chunk-0",
+        "rfc:7206::chunk-0"
+      ],
+      "retrieved_ids": [
+        "rfc:7463::chunk-1",
+        "rfc:7262::chunk-4",
+        "rfc:7245::chunk-5",
+        "rfc:7247::chunk-4",
+        "rfc:7462::chunk-1"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.0,
+      "precision@3": 0.0,
+      "mrr@3": 0.0,
+      "hit@3": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "mrr@5": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "id": "q12",
+      "question": "Using RFC 7207 and RFC 7254, which organizations are associated with the URN namespaces each document registers?",
+      "question_type": "multi-hop",
+      "gold_chunk_ids": [
+        "rfc:7207::chunk-0",
+        "rfc:7254::chunk-0"
+      ],
+      "retrieved_ids": [
+        "rfc:7467::chunk-0",
+        "rfc:7207::chunk-0",
+        "rfc:7207::chunk-8",
+        "rfc:7467::chunk-3",
+        "rfc:7207::chunk-7"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "mrr@1": 0.0,
+      "hit@1": 0.0,
+      "recall@3": 0.5,
+      "precision@3": 0.3333333333333333,
+      "mrr@3": 0.5,
+      "hit@3": 1.0,
+      "recall@5": 0.5,
+      "precision@5": 0.2,
+      "mrr@5": 0.5,
+      "hit@5": 1.0
+    }
+  ]
+}

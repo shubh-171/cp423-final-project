@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+*.log
+
+# large model / index caches can be rebuilt
+indexes/
+*.pkl
+*.npy
+*.npz
+
+# local run logs
+results/run_all.log
+
+# Hugging Face / torch caches should stay local
+.cache/
