@@ -4,8 +4,8 @@ Retrieval-Augmented Generation system over a corpus of IETF RFC documents. The p
 
 ## Team
 
-- Student 1: Shubh Upadhyay, ID: 169024283
-- Student 2: Aaryan Brahmbhatt, ID: 169031348
+- Shubh Upadhyay, 169024283
+- Aaryan Brahmbhatt, 169031348
 
 ## Project layout
 
